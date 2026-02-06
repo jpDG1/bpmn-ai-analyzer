@@ -23,7 +23,7 @@ Inteligentny system obsługi zgłoszeń klientów wykorzystujący procesy BPMN i
 | **Krytyczny** | Natychmiast | Hakowanie konta, atak na system |
 
 ## Instalacja
-
+GitHub https://github.com/jpDG1/bpmn-ai-analyzer.git
 ### Wymagania
 
 - Python 3.8+
